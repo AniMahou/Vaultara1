@@ -1,0 +1,184 @@
+/* GooeyNav - mobile friendly small sizes */
+:root {
+    --color-1: #06b6d4;
+    --color-2: #3b82f6;
+    --color-3: #7c3aed;
+    --color-4: #06d6a0;
+  }
+  
+  /* container tuned for inline use inside navbar */
+  .gooey-nav-container {
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+    height: 100%;
+    pointer-events: auto;
+  }
+  
+  /* inline compact nav */
+  .gooey-nav-container nav {
+    display: inline-flex;
+    align-items: center;
+  }
+  
+  /* reduce gap for mobile */
+  .gooey-nav-container nav ul {
+    display: flex;
+    gap: 0.35em;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    position: relative;
+    z-index: 4;
+    color: rgb(161,200,229);
+    align-items: center;
+  }
+  
+  /* items small, pill shaped */
+  .gooey-nav-container nav ul li {
+    border-radius: 100vw;
+    position: relative;
+    cursor: pointer;
+    transition: background-color 0.22s ease, color 0.22s ease, box-shadow 0.22s ease;
+    box-shadow: 0 0 0.5px 1px transparent;
+    color: rgb(161,200,229);
+  }
+  
+  /* compact button */
+  .gooey-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0.36em 0.6em;
+    border-radius: 999px;
+    background: transparent;
+    border: none;
+    color: inherit;
+    font-weight: 700;
+    cursor: pointer;
+    font-size: 0.82rem;
+    line-height: 1;
+  }
+  
+  /* active pill */
+  .gooey-nav-container nav ul li::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    border-radius: 999px;
+    background: rgba(37,96,205,0.14); /* subtle mobile pill */
+    opacity: 0;
+    transform: scale(0.96);
+    transition: all 0.24s ease;
+    z-index: -1;
+  }
+  
+  .gooey-nav-container nav ul li.active {
+    color: #eaf9ff;
+  }
+  
+  .gooey-nav-container nav ul li.active::after {
+    opacity: 1;
+    transform: scale(1);
+  }
+  
+  /* effect spans - keep pointer-events none and small */
+  .gooey-nav-container .effect {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 0;
+    height: 0;
+    opacity: 1;
+    pointer-events: none;
+    display: grid;
+    place-items: center;
+    z-index: 2;
+    transition: all 0.22s ease;
+  }
+  
+  /* text overlay small and non-blocking */
+  .gooey-nav-container .effect.text {
+    color: rgb(222,195,195);
+    transition: color 0.22s ease;
+    z-index: 3;
+    pointer-events: none;
+  }
+  
+  /* filter/pill overlay tuned for mobile: don't invert or create large black blob */
+  .gooey-nav-container .effect.filter {
+    filter: blur(4px) saturate(1.02);
+    mix-blend-mode: normal;
+    will-change: width, height, transform, opacity;
+    pointer-events: none;
+  }
+  
+  /* small pill, subtle */
+  .gooey-nav-container .effect.filter::after {
+    content: "";
+    position: absolute;
+    inset: -8px;
+    background: rgba(13,40,67,0.9);
+    transform: scale(0.2);
+    opacity: 0;
+    z-index: -1;
+    border-radius: 999px;
+    transition: transform 0.22s cubic-bezier(0.22,0.9,0.3,1), opacity 0.22s ease;
+    box-shadow: 0 1px 1px rgba(8,32,64,0.08);
+  }
+  
+  .gooey-nav-container .effect.active::after {
+    transform: scale(1);
+    opacity: 1;
+  }
+  
+  .gooey-nav-container .effect.text.active {
+    color: #031428;
+  }
+  
+  /* particle + point sizes smaller on mobile */
+  .particle,
+  .point {
+    display: block;
+    opacity: 0;
+    width: 12px;
+    height: 12px;
+    border-radius: 100%;
+    transform-origin: center;
+  }
+  
+  .particle {
+    position: absolute;
+    top: calc(50% - 6px);
+    left: calc(50% - 6px);
+    animation: particle var(--time) ease 1;
+  }
+  
+  .point {
+    background: var(--color-1);
+    opacity: 1;
+    animation: point var(--time) ease 1;
+  }
+  
+  /* keyframes left as-is but will run smaller for mobile */
+  @keyframes particle { 
+    0% { transform: rotate(0deg) translate(var(--start-x), var(--start-y)); opacity:1; }
+    70% { transform: rotate(calc(var(--rotate) * 0.5)) translate(calc(var(--end-x) * 1.2), calc(var(--end-y) * 1.2)); opacity:1;}
+    85% { transform: rotate(calc(var(--rotate) * 0.66)) translate(calc(var(--end-x)), calc(var(--end-y))); opacity:1;}
+    100% { transform: rotate(calc(var(--rotate) * 1.2)) translate(calc(var(--end-x) * 0.5), calc(var(--end-y) * 0.5)); opacity:1;}
+  }
+  @keyframes point {
+    0% { transform: scale(0); opacity:0; }
+    25% { transform: scale(calc(var(--scale) * 0.25)); }
+    38% { opacity:1; }
+    65% { transform: scale(var(--scale)); opacity:1; }
+    100% { transform: scale(0); opacity:0; }
+  }
+  
+  /* desktop uplift if you open on a wider screen */
+  @media (min-width: 880px) {
+    .gooey-nav-container nav ul { gap: 0.6em; }
+    .gooey-btn { font-size: 0.95rem; padding: 0.45em 0.8em; }
+    .particle, .point { width: 18px; height: 18px; }
+  }
+  

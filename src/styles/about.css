@@ -1,0 +1,165 @@
+/* about.css - mobile-first for 9:16 portrait */
+.about-root {
+    min-height: 100svh;
+    color: #e6f6ff;
+    background: linear-gradient(180deg, #041428 0%, #04172a 65%);
+    padding-bottom: 92px;
+    box-sizing: border-box;
+    font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, Arial;
+  }
+  
+  /* HERO */
+  .about-hero {
+    position: relative;
+    width: 100%;
+    min-height: 44svh; /* mobile hero height */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    border-bottom: 1px solid rgba(255,255,255,0.02);
+  }
+  
+  /* hero image fills the block and is centered */
+  .about-hero-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    filter: saturate(1.02) contrast(0.92);
+    transform: scale(1.02);
+    display: block;
+  }
+  
+  /* overlay containing mottos */
+  .about-hero-overlay {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    pointer-events: none;
+    z-index: 6;
+    padding: 20px;
+  }
+  
+  /* motto container */
+  .motto-rotator {
+    position: relative;
+    width: 100%;
+    max-width: 720px;
+    text-align: center;
+    pointer-events: none;
+  }
+  
+  /* each motto large on mobile using svh */
+  .motto-item {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    opacity: 0;
+    transform: translateY(8px);
+    transition: opacity 560ms cubic-bezier(.2,.9,.3,1), transform 560ms cubic-bezier(.2,.9,.3,1);
+    font-weight: 800;
+    font-size: clamp(20px, 6.8vw, 44px); /* tuned for mobile */
+    letter-spacing: 0.4px;
+    line-height: 1.02;
+    color: #e9fbff;
+    text-shadow: 0 8px 28px rgba(2,8,20,0.6), 0 2px 6px rgba(4,12,36,0.45);
+    padding: 0 14px;
+  }
+  
+  /* visible motto */
+  .motto-item.is-visible {
+    opacity: 1;
+    transform: translateY(0);
+  }
+  
+  /* accent underline */
+  .motto-item::after {
+    content: '';
+    display: block;
+    width: 90px;
+    height: 6px;
+    margin: 14px auto 0;
+    border-radius: 6px;
+    background: linear-gradient(90deg, rgba(14,165,233,0.95), rgba(59,130,246,0.95));
+    box-shadow: 0 10px 30px rgba(59,130,246,0.12);
+  }
+  
+  /* TEAM SECTION */
+  .team-section {
+    padding: 28px 18px;
+    max-width: 720px;
+    margin: 0 auto;
+    box-sizing: border-box;
+  }
+  
+  .team-heading {
+    font-size: 20px;
+    color: #dff6ff;
+    margin: 0 0 12px 0;
+    font-weight: 800;
+    text-align: left;
+  }
+  
+  /* 1 column grid by default for mobile */
+  .team-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+  
+  /* PROFILE CARD styles kept mobile friendly */
+  .profile-card {
+    background: linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 14px 40px rgba(2,8,20,0.5);
+    display: flex;
+    flex-direction: column;
+    transition: transform 0.22s cubic-bezier(.22,.9,.3,1), box-shadow 0.22s ease;
+    min-height: 240px;
+  }
+  
+  /* image area */
+  .card-media {
+    position: relative;
+    height: 160px;
+    background: linear-gradient(180deg, rgba(6,20,36,0.4), rgba(4,12,24,0.4));
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  .card-avatar { width: 100%; height: 100%; object-fit: cover; }
+  
+  /* overlay pill */
+  .card-overlay { position: absolute; left: 12px; bottom: 10px; display:flex; gap:8px; pointer-events:none; }
+  
+  /* body */
+  .card-body { padding: 12px; display:flex; flex-direction:column; gap:8px; }
+  .card-name { font-weight:800; font-size:16px; color:#e9fbff; }
+  .card-title { font-weight:600; font-size:13px; color: rgba(191,228,255,0.85); }
+  .card-handle { font-weight:700; font-size:12px; color: rgba(191,228,255,0.6); margin-top:6px; }
+  
+  /* actions */
+  .card-actions { display:flex; gap:10px; align-items:center; }
+  .btn-small { padding: 8px 12px; border-radius: 10px; background: linear-gradient(90deg,#3b82f6,#06b6d4); color:white; font-weight:800; }
+  
+  /* show 2-column grid on wider phones / tablets */
+  @media (min-width: 520px) {
+    .team-grid { grid-template-columns: repeat(2, 1fr); gap: 16px; }
+    .motto-item { font-size: clamp(24px, 6.2vw, 56px); }
+    .about-hero { min-height: 48svh; }
+  }
+  
+  /* desktop fallback */
+  @media (min-width: 880px) {
+    .about-root { padding-bottom: 120px; }
+    .about-hero { min-height: 56vh; }
+    .motto-item { font-size: clamp(28px, 4.6vw, 72px); }
+    .team-section { padding: 64px 28px; max-width: 1200px; }
+    .team-grid { grid-template-columns: repeat(2, 1fr); gap: 18px; }
+  }
+  
