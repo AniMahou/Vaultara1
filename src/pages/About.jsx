@@ -3,39 +3,43 @@ import React from 'react';
 import ProfileCard from '../components/ProfileCard';
 import '../styles/about.css';
 import tabib from '../assets/images/tabib.jpg'; 
+import Sieam from '../assets/images/sieam.jpg'; 
+import Nafis from '../assets/images/nafis.jpg'; 
+import Sayma from '../assets/images/sayma.jpg'; 
+
 import background from '../assets/images/about.avif';
 const teammates = [
   {
     name: "Tabib Hassan",
-    title: "Software Engineer",
+    title: "Frontend Developer",
     handle: "Otaku_Zoldyck",
     status: "Online",
     contactText: "Contact Me",
     avatarUrl: tabib
   },
   {
-    name: "Mina K. Rahman",
-    title: "Product Designer",
-    handle: "minak",
-    status: "Away",
-    contactText: "Contact",
-    avatarUrl: "/images/avatar2.jpg"
-  },
-  {
-    name: "Arif H. Khan",
-    title: "Backend Engineer",
-    handle: "arifhk",
-    status: "Online",
-    contactText: "Contact",
-    avatarUrl: "/images/avatar3.jpg"
-  },
-  {
-    name: "Sofia L. Gomez",
-    title: "Growth Lead",
-    handle: "sofiag",
+    name: "Sieam Shahriare",
+    title: "AI Developer",
+    handle: "Sieam",
     status: "Busy",
     contactText: "Reach Out",
-    avatarUrl: "/images/avatar4.jpg"
+    avatarUrl: Sieam
+  },
+  {
+    name: "Nafis Ahnaf Jamil",
+    title: "Backend Developer",
+    handle: "Nafis",
+    status: "Online",
+    contactText: "Contact",
+    avatarUrl: Nafis
+  },
+  {
+    name: "Sayma Tasnim",
+    title: "UI/UX Designer",
+    handle: "Sayma",
+    status: "Busy",
+    contactText: "Reach Out",
+    avatarUrl: Sayma
   }
 ];
 
