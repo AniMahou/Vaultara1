@@ -40,6 +40,7 @@ router.get("/", (req, res) => {
   res.json(filteredJobs);
 });
 
+
 // GET single job
 router.get("/:id", (req, res) => {
   const job = jobs.find((j) => j._id === req.params.id);
@@ -50,5 +51,6 @@ router.get("/:id", (req, res) => {
 
   res.json(job);
 });
+
 
 module.exports = router;

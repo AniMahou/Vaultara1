@@ -13,8 +13,8 @@ export default function Home() {
         animate={{ opacity: 1, y: 0 }}
         transition={{ duration: 0.7 }}
       >
-        <h1>Welcome to UniFinder</h1>
-        <p>Discover universities around the world and filter your ideal programs.</p>
+        <h1>Welcome to Vaultara</h1>
+        <p>Discover Interns around the world and filter your ideal programs.</p>
         <button onClick={() => navigate("/dashboard")}>Go to Dashboard</button>
       </motion.div>
     </div>

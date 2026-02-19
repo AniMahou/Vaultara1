@@ -10,6 +10,7 @@ export default function JobCard({ job, index }) {
     Urgent: "#d69e2e",
   };
 
+  
   return (
     <motion.div
       className="job-card"

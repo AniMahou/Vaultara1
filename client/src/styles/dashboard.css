@@ -13,16 +13,17 @@
     padding: 1.5rem;
     border-radius: 16px;
     display: flex;
-    flex-direction: column;
+    flex-direction: row;
     gap: 1rem;
   }
   
   .dashboard-filters input,
-  .dashboard-filters select {
+  .dashboard-filters select, .dashboard-filter label {
     padding: 0.6rem 1rem;
     border-radius: 10px;
     border: 1px solid #c6f6d5;
-    font-size: 0.95rem;
+    font-size: 1rem;
+    flex-direction: column;
   }
   
   .dashboard-main {
