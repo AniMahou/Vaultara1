@@ -1,0 +1,83 @@
+/* Light mint/emerald theme */
+:root {
+    --primary-color: #10b981; /* emerald */
+    --secondary-color: #d1fae5; /* light mint */
+    --accent-color: #6ee7b7;
+    --text-color: #065f46;
+    --bg-color: #f0fdf4;
+  }
+  
+  body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    background-color: var(--bg-color);
+    color: var(--text-color);
+  }
+  
+  a {
+    text-decoration: none;
+    color: var(--primary-color);
+  }
+  
+  button {
+    background-color: var(--primary-color);
+    border: none;
+    color: white;
+    padding: 0.5rem 1rem;
+    border-radius: 0.4rem;
+    cursor: pointer;
+    transition: 0.2s all;
+  }
+  
+  button:hover {
+    background-color: var(--accent-color);
+    color: #065f46;
+  }
+  
+  h1, h2, h3 {
+    margin: 0;
+  }
+  
+  .home-container {
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  
+  .home-card {
+    text-align: center;
+    background: #d8f0df;
+    padding: 3rem 2rem;
+    border-radius: 12px;
+    box-shadow: 3px 10px 10px rgba(0,0,0,0.08);
+  }
+  
+  .home-card h1 {
+    color: #2f855a; /* emerald green */
+    margin-bottom: 1rem;
+    font-size: 2.5rem;
+  }
+  
+  .home-card p {
+    margin-bottom: 2rem;
+    font-size: 1.2rem;
+    line-height: 1.4;
+  }
+  
+  .home-card button {
+    padding: 0.7rem 2rem;
+    font-size: 1rem;
+    background-color: #48bb78; /* mint green */
+    border: none;
+    border-radius: 8px;
+    color: #fff;
+    cursor: pointer;
+    transition: all 0.3s ease;
+  }
+  
+  .home-card button:hover {
+    background-color: #38a169;
+    transform: translateY(-3px);
+  }
+  

@@ -1,0 +1,35 @@
+.job-details-container {
+    max-width: 700px;
+    margin: 2rem auto;
+    padding: 2rem;
+    background: #e6f4ea;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+  }
+  
+  .job-details-container h2 {
+    color: #2f855a;
+    margin-bottom: 1rem;
+  }
+  
+  .job-details-container h3 {
+    margin-top: 1.5rem;
+    color: #276749;
+  }
+  
+  .job-details-container button {
+    margin-top: 2rem;
+    padding: 0.7rem 1.8rem;
+    background-color: #48bb78;
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+  }
+  
+  .job-details-container button:hover {
+    background-color: #38a169;
+    transform: translateY(-2px);
+  }
+  

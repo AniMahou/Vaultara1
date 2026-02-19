@@ -1,0 +1,58 @@
+[
+    {
+      "_id": "1",
+      "title": "Frontend Developer",
+      "company": "Tech Solutions",
+      "location": "Remote",
+      "type": "Full-time",
+      "salary": "$2000/month",
+      "status": "Available",
+      "description": "Build responsive UI using React and modern CSS.",
+      "requirements": "React, JavaScript, CSS, REST APIs"
+    },
+    {
+      "_id": "2",
+      "title": "Backend Engineer",
+      "company": "DataCorp",
+      "location": "New York",
+      "type": "Full-time",
+      "salary": "$2500/month",
+      "status": "Urgent",
+      "description": "Develop scalable APIs with Node.js.",
+      "requirements": "Node.js, Express, MongoDB, JWT"
+    },
+    {
+      "_id": "3",
+      "title": "UI/UX Designer",
+      "company": "Creative Labs",
+      "location": "London",
+      "type": "Part-time",
+      "salary": "$1500/month",
+      "status": "Not Available",
+      "description": "Design web/mobile interfaces.",
+      "requirements": "Figma, Adobe XD, Prototyping"
+    },
+    {
+      "_id": "4",
+      "title": "Full Stack Intern",
+      "company": "StartupHub",
+      "location": "Remote",
+      "type": "Internship",
+      "salary": "$800/month",
+      "status": "Available",
+      "description": "Assist in MERN stack development.",
+      "requirements": "React, Node.js, MongoDB"
+    },
+    {
+      "_id": "5",
+      "title": "DevOps Engineer",
+      "company": "CloudNet",
+      "location": "Berlin",
+      "type": "Full-time",
+      "salary": "$3000/month",
+      "status": "Urgent",
+      "description": "Manage CI/CD and cloud infrastructure.",
+      "requirements": "Docker, AWS, CI/CD"
+    }
+  ]
+  
